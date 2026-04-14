@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-surface: #f7f9ff;
+  --color-surface-container: #eff4fc;
+  --color-surface-container-low: #eff4fc;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary: #003461;
+  --color-primary-container: #004b87;
+  --color-secondary: #006970;
+  --color-secondary-container: #7af1fc;
+  --color-tertiary: #634400;
+  --color-tertiary-container: #ffdeaa;
+  --color-on-surface: #161c22;
+  --color-on-surface-variant: #424750;
+  --color-outline-variant: #c2c6d1;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-xl;
+  }
+
+  .bg-primary-gradient {
+    background: linear-gradient(135deg, #003461 0%, #004b87 100%);
+  }
+}
